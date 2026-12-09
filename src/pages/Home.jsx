@@ -1,9 +1,9 @@
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
 
 import heroImage from "../assets/hero-construction.jpg";
 
+function Home() {
   const skilledWorkers = [
     {
       icon: "engineering",
@@ -834,7 +834,6 @@ import heroImage from "../assets/hero-construction.jpg";
       </section>
 
 
-      {/* Jotform AI agent is loaded as a compact floating widget. */}
 
       {/* =====================================================
           WHATSAPP
