@@ -1,9 +1,23 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
 
 import heroImage from "../assets/hero-construction.jpg";
 
 function Home() {
+  useEffect(() => {
+    const scriptId = "shreeji-jotform-agent-embed";
+
+    if (document.getElementById(scriptId)) return;
+
+    const script = document.createElement("script");
+    script.id = scriptId;
+    script.src =
+      "https://cdn.jotfor.ms/agent/embedjs/01a1cae5953070008cef7a447a34c5bd0cb4/embed.js";
+    script.async = true;
+    document.body.appendChild(script);
+  }, []);
+
   const skilledWorkers = [
     {
       icon: "engineering",
